@@ -1,0 +1,6 @@
+{
+  "name": "Pro-Inventory System",
+  "description": "Enterprise-grade smart warehouse and inventory management system with AI-powered scanning and real-time auditing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI-powered inventory scanning", "Real-time audit logs", "User role management", "Inventory modification tracking"]
+}
